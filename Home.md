@@ -12,3 +12,14 @@ Math object: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/G
 
 Math.round(number) returns the value of a number rounded to the nearest integer.
 
+
+Useful stuff for possible future usage:
+
+jQuery Draggable: 
+* https://jqueryui.com/draggable/
+* Draggable without jQueryUI (pure HTML) : jsfiddle.net/tovic/mkUJf/0
+
+HTML5 client-side storage:
+* http://www.w3schools.com/html/html5_webstorage.asp
+* http://www.html5rocks.com/en/tutorials/offline/storage/
+
