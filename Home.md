@@ -48,9 +48,13 @@ References:
 Todos:
 * Check is JQuery and JQuery UI is loaded, before running the script.
 
-### Useful stuff for possible future usage:
+### HTML5 client-side storage
+Local storage is per origin (per domain and protocol). All pages, from one origin, can store and access the same data.
 
-HTML5 client-side storage:
+References:
 * http://www.w3schools.com/html/html5_webstorage.asp
 * http://www.html5rocks.com/en/tutorials/offline/storage/
 
+### Useful stuff for possible future usage:
+* MVC pattern
+* observer pattern
