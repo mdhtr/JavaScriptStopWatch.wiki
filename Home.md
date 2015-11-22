@@ -25,6 +25,7 @@ Draggable Design:
 * [containment](http://api.jqueryui.com/draggable/#option-containment): "document" --> dragging only within the bounds of the specified element or region.
 * [scroll](http://api.jqueryui.com/draggable/#option-scroll): false --> do not auto-scroll while dragging. This keeps the user from dragging the element to a place that was not originally intended to exist in the containing page.
 * [stack](http://api.jqueryui.com/draggable/#option-stack): "body" --> automatically control the zIndex of the draggable element to bring it to the front.
+* [stop](http://api.jqueryui.com/draggable/#event-stop): function( event, ui ) {this.position = ui.helper.position();} --> when the dragging stops, the function attached to the stop event runs. This function saves the div's new position to the view object.
 
 Style Design:
 * Absolute positioning: an element that is positioned absolutely is taken out of the flow and thus takes up no space when placing other elements. The absolutely positioned element is positioned relative to nearest positioned ancestor(non static). If a positioned ancestor doesn't exist, the initial container is used.
@@ -50,8 +51,15 @@ Todos:
 
 ### HTML5 client-side storage
 Local storage is per origin (per domain and protocol). All pages, from one origin, can store and access the same data.
+In this project we need the following object: window.localStorage - stores data with no expiration date
+In most browsers, localstorage only stores strings, so we will use JSON.stringify() to convert objects to strings.
+LocalStorage is an example of a NoSQL key-value store.
+
+Persistence design:
+* 
 
 References:
+* https://html.spec.whatwg.org/multipage/webstorage.html
 * http://www.w3schools.com/html/html5_webstorage.asp
 * http://www.html5rocks.com/en/tutorials/offline/storage/
 
