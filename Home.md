@@ -60,6 +60,7 @@ Serialize:
 * In most browsers, localstorage only stores strings, so we will use JSON.stringify() to convert objects to strings.
 * We do not need to store the view's div in the storage. We only need the position to be able to rebuild the view. From the model, we need everything.
 * The object must be saved on every user interaction.
+* The object must get a unique key to be stored.
 
 Deserialize: 
 * The objects must be reloaded if change occurred in the storage.
