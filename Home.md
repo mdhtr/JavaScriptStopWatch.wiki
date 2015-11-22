@@ -37,11 +37,13 @@ Base DIV (ancestor):
 
 Draggable DIV:
 * position = 'absolute';
-* top = "200px"; left = "40px"; --> 
+* top = "200px"; left = "40px"; --> to set the newly created instance somewhere in the middle of the page.
 
 References:
-* https://jqueryui.com/draggable/
+* JQuery UI: https://jqueryui.com/draggable/
 * Draggable without jQueryUI (pure HTML) : jsfiddle.net/tovic/mkUJf/0
+* CSS Positioning: https://developer.mozilla.org/en-US/docs/Web/CSS/position
+* CSS Positioning: http://www.w3schools.com/css/css_positioning.asp
 
 Todos:
 * Check is JQuery and JQuery UI is loaded, before running the script.
