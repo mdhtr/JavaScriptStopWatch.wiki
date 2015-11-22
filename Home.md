@@ -52,11 +52,18 @@ Todos:
 ### HTML5 client-side storage
 Local storage is per origin (per domain and protocol). All pages, from one origin, can store and access the same data.
 In this project we need the following object: window.localStorage - stores data with no expiration date
-In most browsers, localstorage only stores strings, so we will use JSON.stringify() to convert objects to strings.
 LocalStorage is an example of a NoSQL key-value store.
 
 Persistence design:
-* 
+
+Serialize: 
+* In most browsers, localstorage only stores strings, so we will use JSON.stringify() to convert objects to strings.
+* We do not need to store the view's div in the storage. We only need the position to be able to rebuild the view. From the model, we need everything.
+* The object must be saved on every user interaction.
+
+Deserialize: 
+* The objects must be reloaded if change occurred in the storage.
+* The storage must be queried regularly for changes, in case the change was done in a different browser window.
 
 References:
 * https://html.spec.whatwg.org/multipage/webstorage.html
