@@ -2,7 +2,7 @@ Welcome to the JavaScriptStopWatch wiki!
 
 This page collects some ideas, tricks and tips for creating the Stopwatch.
 
-### Javascript Objects in use:
+### Javascript Objects in use
 
 Date object: 
 * https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date
@@ -12,12 +12,41 @@ Math object:
 * https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math
 * Math.round(number) returns the value of a number rounded to the nearest integer.
 
+### Notes on JQuery UI Draggable
 
-### Useful stuff for possible future usage:
+Prerequisites:
+* JQuery and JQuery UI must be loaded before trying to use draggable.
+* Draggable is set on JQuery selected DOM elements.
+* The easiest way is to set an element draggable based on its class or ID.
+* The style of the element(s) will most likely have to be set to some meaningful values.
 
-jQuery Draggable: 
+Draggable Design:
+* [snap](http://api.jqueryui.com/draggable/#option-snap): '.jssw' --> snap to other '.jssw' class draggable elements.
+* [containment](http://api.jqueryui.com/draggable/#option-containment): "document" --> dragging only within the bounds of the specified element or region.
+* [scroll](http://api.jqueryui.com/draggable/#option-scroll): false --> do not auto-scroll while dragging. This keeps the user from dragging the element to a place that was not originally intended to exist in the containing page.
+* [stack](http://api.jqueryui.com/draggable/#option-stack): "body" --> automatically control the zIndex of the draggable element to bring it to the front.
+
+Style Design:
+* Absolute positioning: an element that is positioned absolutely is taken out of the flow and thus takes up no space when placing other elements. The absolutely positioned element is positioned relative to nearest positioned ancestor(non static). If a positioned ancestor doesn't exist, the initial container is used.
+
+Base DIV (ancestor):
+* position: absolute; 
+* top: 0px; 
+* left: 0px; 
+* z-index: 3000; --> to try set it on top of everything else
+
+Draggable DIV:
+* position = 'absolute';
+* top = "200px"; left = "40px"; --> 
+
+References:
 * https://jqueryui.com/draggable/
 * Draggable without jQueryUI (pure HTML) : jsfiddle.net/tovic/mkUJf/0
+
+Todos:
+* Check is JQuery and JQuery UI is loaded, before running the script.
+
+### Useful stuff for possible future usage:
 
 HTML5 client-side storage:
 * http://www.w3schools.com/html/html5_webstorage.asp
